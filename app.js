@@ -1,7 +1,7 @@
 const input = document.querySelector(".enter");
 const button = document.querySelector(".get-weather")
 const card = document.querySelector(".card")
-const apiKey = "f592f4c8e9f99994f162162fb7aeecc3"
+const apiKey = API_KEY
 
 button.addEventListener("click", async e => {
     const city = input.value;
